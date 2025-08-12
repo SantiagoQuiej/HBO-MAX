@@ -1,0 +1,685 @@
+* {
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    overflow-x: none;
+}
+
+html {
+    font-size: 62.5%;
+    font-family: Max Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, Noto Sans, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+    ;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+nav {
+    width: 100%;
+    height: 5rem;
+    position: fixed;
+    display: flex;
+    background-color: rgb(15, 15, 15);
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+
+}
+
+.menu1 {
+    display: flex;
+    width: 100%;
+    justify-content: end;
+    padding: 1rem;
+}
+
+.menu {
+    font-family: Arial;
+    width: 30rem;
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+    padding: 1rem;
+    font-size: 1.3rem;
+    align-items: end;
+    color: white;
+}
+
+.logo {
+    width: 14rem;
+    padding: 2rem;
+}
+
+.borde3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 3rem;
+    color: black;
+    background-color: white;
+    padding: 1rem;
+    border-radius: 0.5rem;
+
+}
+
+.borde1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 3rem;
+    color: white;
+
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+.imagen-uno {
+    position: relative;
+    width: 100%;
+    min-height: 110rem;
+    height: 110rem;
+    bottom: 24rem;
+}
+
+.hola {
+    color: white;
+}
+
+.sub {
+    border: 2rem solid white;
+
+}
+
+.listas1 {
+    position: relative;
+    list-style: none;
+
+}
+
+.max {
+    position: relative;
+    left: 5rem;
+    padding: 1rem;
+}
+
+.planes {
+    color: white;
+    font-size: 3rem;
+    padding: 1rem;
+}
+
+.sub {
+    position: relative;
+    font-size: 1.5rem;
+    text-align: center;
+    width: 20rem;
+    border: 1.5rem solid white;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    left: 16rem;
+    border-radius: 1rem;
+}
+
+.box2 {
+    position: relative;
+    bottom: 76rem;
+    margin-left: auto;
+    margin-right: auto;
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.ul {
+    position: relative;
+    color: white;
+    bottom: 65rem;
+    margin-left: auto;
+    margin-right: auto;
+    width: 60rem;
+    list-style: none;
+}
+
+.listas6 {
+    width: 100%;
+    height: 10rem;
+}
+
+.planes {
+    position: relative;
+}
+
+.planes1 {
+    position: relative;
+    display: flex;
+    justify-content: end;
+    font-size: 1.5rem;
+    right: 16rem;
+}
+
+.cuotas {
+    position: relative;
+    display: flex;
+    color: white;
+    width: 40rem;
+    height: 4rem;
+    border: 0.1rem solid rgba(255, 255, 255, .15);
+    background-color: rgba(255, 255, 255, .15);
+    ;
+    justify-content: space-evenly;
+    bottom: 63rem;
+    margin-left: auto;
+    margin-right: auto;
+    list-style-type: none;
+    font-size: 2.5rem;
+    border-radius: 3rem;
+}
+
+.anual1 {
+    color: black;
+    position: relative;
+    display: flex;
+    left: 2.5rem;
+    border: 0.5rem solid white;
+    background-color: white;
+    border-radius: 2.6rem;
+    padding: 1rem;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    width: 19rem;
+}
+
+.Mensual {
+    font-size: 1.5rem;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.estandar {
+    display: flex;
+    position: relative;
+    width: 70%;
+    height: auto;
+    bottom: 60rem;
+    justify-content: space-evenly;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.a {
+
+    background-color: white;
+    border: 0.1rem solid white;
+    width: 36rem;
+    height: 40rem;
+    border-radius: 1rem;
+}
+
+.e {
+
+    background-color: white;
+    border: 0.1rem solid white;
+    width: 36rem;
+    height: 40rem;
+    border-radius: 1rem;
+}
+
+.i {
+
+    background-color: white;
+    border: 0.1rem solid white;
+    width: 36rem;
+    height: 40rem;
+    border-radius: 1rem;
+}
+
+h1 {
+    width: 100%;
+    height: 15%;
+    color: black;
+    padding: 2rem;
+}
+
+hr {
+    position: relative;
+    width: 34rem;
+    left: 1rem;
+    border: 0.1rem solid rgba(0, 0, 0, .2);
+    ;
+    background-color: rgba(0, 0, 0, .2);
+    ;
+}
+
+.promo {
+    height: 14.5rem;
+    list-style: none;
+    font-size: 1.5rem;
+    padding-left: 2rem;
+    padding-top: 1rem;
+}
+
+.fa-solid {
+    padding-right: 1rem;
+}
+
+.precio {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    font-size: 1.6rem;
+}
+
+.mes {
+    position: relative;
+    margin-top: auto;
+    margin-bottom: auto;
+    top: 0.5rem;
+    right: 7.5rem;
+}
+
+.anual {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    font-size: 2rem;
+}
+
+h3 {
+    position: relative;
+    text-align: center;
+    font-size: 1.5rem;
+    top: 3rem;
+}
+
+.link {
+    background-color: #4F6984;
+    color: white;
+    padding: 1.2rem;
+    border-radius: 1rem;
+}
+
+.link:hover {
+    border-color: rebeccapurple;
+}
+
+.help {
+    position: relative;
+    bottom: 50rem;
+    width: 53%;
+    font-size: 1.rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 1rem;
+}
+
+.azul {
+    color: rgb(79, 139, 255);
+}
+
+.ayuda {
+    color: white;
+}
+
+.nuevo {
+    display: flex;
+    position: relative;
+    bottom: 40rem;
+    justify-content: center;
+
+}
+
+.nuevo1 {
+    font-size: 3.4rem;
+    color: white;
+    align-items: center;
+}
+
+.peliculas {
+    display: flex;
+    position: relative;
+    bottom: 30rem;
+
+}
+
+.pelicula1 {
+    position: relative;
+    width: 11vw;
+}
+
+.NIÑOS {
+    font-size: 1.5rem;
+    position: relative;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+
+}
+
+.NIÑOS2 {
+    font-size: 1.3rem;
+    position: relative;
+    color: rgba(231, 231, 231, 0.8);
+    padding: 0.3rem;
+    text-align: center;
+
+}
+
+.scroll {
+    position: relative;
+    overflow-x: scroll;
+    bottom: 28rem;
+}
+
+.estreno {
+    position: relative;
+    color: white;
+    bottom: 20rem;
+    font-size: 4.5rem;
+    text-align: center;
+}
+
+.estreno1 {
+    position: relative;
+    bottom: 17rem;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.linea1,
+.linea2,
+.linea3 {
+    display: flex;
+    width: 100%;
+    height: auto;
+    justify-content: center;
+}
+
+.lin1,
+.lin2 {
+    padding: 2rem;
+    width: 35rem;
+}
+
+.lin3 {
+    font-size: 1.5rem;
+    display: flex;
+    width: 19rem;
+    height: 5rem;
+    background-color: white;
+    color: black;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1rem;
+}
+
+.lin3:hover,
+.borde1:hover {
+    background-color: rgb(192, 191, 191);
+}
+
+.link:hover {
+    border: 0.2rem solid navy;
+}
+
+.descubre {
+    position: relative;
+    color: white;
+    bottom: 3rem;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.comedia {
+    position: relative;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.texto {
+    display: flex;
+    width: 100%;
+    height: auto;
+    color: white;
+    justify-content: center;
+}
+
+.texto1 {
+    font-size: 5rem;
+    padding-left: 8rem;
+    padding-right: 8rem;
+}
+
+.texto1 {
+    cursor: pointer;
+}
+
+.tex1 {
+    font-size: 4rem;
+    margin-top: auto;
+    margin-bottom: auto;
+    color: rgb(172, 172, 172);
+}
+
+.fa-solid.fa-chevron-left,
+.fa-solid.fa-chevron-right {
+    font-size: 2rem;
+    margin-top: auto;
+    margin-bottom: auto;
+    color: rgb(172, 172, 172);
+}
+
+.fa-solid.fa-chevron-left:hover,
+.fa-solid.fa-chevron-right:hover,
+.anual1:hover,
+.Mensual:hover {
+    cursor: pointer;
+}
+
+.max1 {
+    position: relative;
+    text-align: center;
+    top: 10rem;
+}
+
+.max2 {
+    width: 30rem;
+}
+
+.diferente {
+    position: relative;
+    top: 13rem;
+}
+
+.contexto {
+    text-align: center;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.pregunta {
+    padding: 2rem;
+    position: relative;
+    font-size: 2.5rem;
+    right: 10rem;
+}
+
+.numero1 {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(#2E3F4D 50%, #4F6984);
+    justify-content: center;
+    position: relative;
+    width: 4rem;
+    height: 4rem;
+    font-size: 2rem;
+    margin-left: auto;
+    margin-right: auto;
+    top: 5rem;
+    right: 37rem;
+    border-radius: 50%;
+}
+
+.Conoce {
+    position: relative;
+    font-size: 2rem;
+    color: #71B8F2;
+    right: 28rem;
+    padding: 1rem;
+}
+
+.frase {
+    width: 100rem;
+    display: flex;
+    text-align: start;
+    position: relative;
+    font-size: 2rem;
+    margin-left: auto;
+    margin-right: auto;
+    left: 16rem;
+}
+
+.mejor {
+    right: 14rem;
+}
+
+.b {
+    width: 100rem;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.formulario1 {
+    position: relative;
+    width: 100%;
+    top: 20rem;
+}
+
+.fa-chevron-down {
+    display: flex;
+    color: gray;
+    position: relative;
+    font-size: 3.5rem;
+    margin-top: auto;
+    margin-bottom: auto;
+    text-align: end;
+}
+
+.red {
+    width: 100%;
+    color: gray;
+    font-size: 2.5rem;
+    padding: 3rem;
+}
+
+.divide {
+    width: 95rem;
+    position: relative;
+    background-color: gray;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.blue {
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 3.5rem;
+}
+
+.fa-chevron-down:hover,
+.red:hover {
+    cursor: pointer;
+    color: white;
+}
+
+.ya {
+    position: relative;
+    width: 100%;
+    top: 30rem;
+    padding: 1rem;
+}
+
+.sobre-mas {
+    display: flex;
+    width: 100rem;
+    justify-content: space-evenly;
+    font-size: 1rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2rem;
+}
+
+.mas-que,
+.fin {
+    padding: 1rem;
+    border-radius: 1rem;
+    color: white;
+}
+
+.sub:hover {
+    background-color: rgb(116, 115, 115);
+    border-color: rgb(116, 115, 115);
+}
+
+.mas-que:hover,
+.fin:hover {
+    background-color: rgb(116, 115, 115);
+}
+
+.politica {
+    display: flex;
+    width: 110rem;
+    justify-content: space-evenly;
+    font-size: 1.5rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2rem;
+}
+
+.werner {
+    color: white;
+    text-align: center;
+}
+
+.redes {
+    position: relative;
+    background-color: #2d3a45;
+    width: 100%;
+    height: 5rem;
+    top: 1rem;
+}
+
+.redes-sociales {
+    display: flex;
+    justify-content: space-evenly;
+    width: 50rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 1rem;
+}
+
+.dos-2 {
+    position: relative;
+    width: 1.5rem;
+    top: 0.5rem;
+}
